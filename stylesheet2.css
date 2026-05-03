@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=Atma:wght@300;400;500;600;700&family=Rokkitt:ital,wght@0,100..900;1,100..900&display=swap');
+
+/*
+font-family: "Atma", system-ui;
+font-family: "Rokkitt", serif;
+*/
+
+body {
+    color: #e26e08;
+    background-color: #FEFDDF;
+        margin: 0;
+    font-family: "rokkitt";
+    font-size: 125%;
+    display: grid;
+    grid-template-columns: 2fr 2fr 2fr 2fr 2fr 2fr;
+    
+    grid-template-areas:
+        "header header header header header header"
+        "nav main main main main main"
+        "footer footer footer footer footer footer";
+    
+}
+
+header {
+    font-family: "atma";
+    font-size: 110%;
+    color:  #e26e08;
+    grid-area: header;
+    text-align: center;
+    padding: 20px;
+    background: #FEFDDF;
+}
+
+header img {
+    max-width: 50px;
+}
+
+p {
+    color: black;
+}
+
+ul {
+    list-style-type: none;
+}
+
+main section ul{
+    display: flex;
+}
+
+nav {
+    grid-area: nav;
+    padding: 20px;
+    background: #b4deff;
+    border-left: 15px solid #fefddf;
+}
+
+div {
+    display: grid;
+    grid-template-rows: 15%;
+}
+
+main {
+    grid-area: main;
+    padding: 20px;
+    display: grid;
+    grid-template-columns: 1fr;
+    
+    gap: 20px;
+}
+
+main {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 1fr;
+    padding: 5%;
+}
+
+footer {
+    grid-area: footer;
+    text-align: center;
+    padding: 20px;
+    background: #ffec7d;
+}
